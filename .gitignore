@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Re-run outputs land beside the pipeline modules.
+runs/
+synpol/traces/
+# Dataset and derived caches are downloaded, not versioned (see DATA.md).
+data/
+cache/
+traces/

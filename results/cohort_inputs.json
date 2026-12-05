@@ -1,0 +1,621 @@
+{
+  "T1": {
+    "paper_id": "T1",
+    "sidecars": [
+      "data/T1/day01.jsonl",
+      "data/T1/day02.jsonl",
+      "data/T1/day03.jsonl",
+      "data/T1/day04.jsonl",
+      "data/T1/day05.jsonl",
+      "data/T1/day06.jsonl",
+      "data/T1/day07.jsonl",
+      "data/T1/day08.jsonl",
+      "data/T1/day09.jsonl",
+      "data/T1/day10.jsonl",
+      "data/T1/day11.jsonl",
+      "data/T1/day12.jsonl",
+      "data/T1/day13.jsonl",
+      "data/T1/day14.jsonl",
+      "data/T1/day15.jsonl",
+      "data/T1/day16.jsonl",
+      "data/T1/day17.jsonl",
+      "data/T1/day18.jsonl",
+      "data/T1/day19.jsonl",
+      "data/T1/day20.jsonl",
+      "data/T1/day21.jsonl",
+      "data/T1/day22.jsonl",
+      "data/T1/day23.jsonl",
+      "data/T1/day24.jsonl",
+      "data/T1/day25.jsonl",
+      "data/T1/day26.jsonl",
+      "data/T1/day27.jsonl",
+      "data/T1/day28.jsonl",
+      "data/T1/day29.jsonl",
+      "data/T1/day30.jsonl",
+      "data/T1/day31.jsonl",
+      "data/T1/day32.jsonl",
+      "data/T1/day33.jsonl",
+      "data/T1/day34.jsonl",
+      "data/T1/day35.jsonl",
+      "data/T1/day36.jsonl"
+    ],
+    "appearance_cache": "cache/T1.npz"
+  },
+  "T2": {
+    "paper_id": "T2",
+    "sidecars": [
+      "data/T2/day01.jsonl",
+      "data/T2/day02.jsonl",
+      "data/T2/day03.jsonl",
+      "data/T2/day04.jsonl",
+      "data/T2/day05.jsonl",
+      "data/T2/day06.jsonl",
+      "data/T2/day07.jsonl",
+      "data/T2/day08.jsonl",
+      "data/T2/day09.jsonl",
+      "data/T2/day10.jsonl",
+      "data/T2/day11.jsonl",
+      "data/T2/day12.jsonl",
+      "data/T2/day13.jsonl",
+      "data/T2/day14.jsonl",
+      "data/T2/day15.jsonl",
+      "data/T2/day16.jsonl",
+      "data/T2/day17.jsonl",
+      "data/T2/day18.jsonl",
+      "data/T2/day19.jsonl",
+      "data/T2/day20.jsonl",
+      "data/T2/day21.jsonl",
+      "data/T2/day22.jsonl",
+      "data/T2/day23.jsonl",
+      "data/T2/day24.jsonl",
+      "data/T2/day25.jsonl",
+      "data/T2/day26.jsonl",
+      "data/T2/day27.jsonl",
+      "data/T2/day28.jsonl",
+      "data/T2/day29.jsonl",
+      "data/T2/day30.jsonl",
+      "data/T2/day31.jsonl",
+      "data/T2/day32.jsonl",
+      "data/T2/day33.jsonl",
+      "data/T2/day34.jsonl",
+      "data/T2/day35.jsonl",
+      "data/T2/day36.jsonl"
+    ],
+    "appearance_cache": "cache/T2.npz"
+  },
+  "T3": {
+    "paper_id": "T3",
+    "sidecars": [
+      "data/T3/day01.jsonl",
+      "data/T3/day02.jsonl",
+      "data/T3/day03.jsonl",
+      "data/T3/day04.jsonl",
+      "data/T3/day05.jsonl",
+      "data/T3/day06.jsonl",
+      "data/T3/day07.jsonl",
+      "data/T3/day08.jsonl",
+      "data/T3/day09.jsonl",
+      "data/T3/day10.jsonl",
+      "data/T3/day11.jsonl",
+      "data/T3/day12.jsonl",
+      "data/T3/day13.jsonl",
+      "data/T3/day14.jsonl",
+      "data/T3/day15.jsonl",
+      "data/T3/day16.jsonl",
+      "data/T3/day17.jsonl",
+      "data/T3/day18.jsonl",
+      "data/T3/day19.jsonl",
+      "data/T3/day20.jsonl",
+      "data/T3/day21.jsonl",
+      "data/T3/day22.jsonl",
+      "data/T3/day23.jsonl",
+      "data/T3/day24.jsonl",
+      "data/T3/day25.jsonl",
+      "data/T3/day26.jsonl",
+      "data/T3/day27.jsonl",
+      "data/T3/day28.jsonl",
+      "data/T3/day29.jsonl",
+      "data/T3/day30.jsonl",
+      "data/T3/day31.jsonl",
+      "data/T3/day32.jsonl",
+      "data/T3/day33.jsonl",
+      "data/T3/day34.jsonl",
+      "data/T3/day35.jsonl",
+      "data/T3/day36.jsonl"
+    ],
+    "appearance_cache": "cache/T3.npz"
+  },
+  "T4": {
+    "paper_id": "T4",
+    "sidecars": [
+      "data/T4/day01.jsonl",
+      "data/T4/day02.jsonl",
+      "data/T4/day03.jsonl",
+      "data/T4/day04.jsonl",
+      "data/T4/day05.jsonl",
+      "data/T4/day06.jsonl",
+      "data/T4/day07.jsonl",
+      "data/T4/day08.jsonl",
+      "data/T4/day09.jsonl",
+      "data/T4/day10.jsonl",
+      "data/T4/day11.jsonl",
+      "data/T4/day12.jsonl",
+      "data/T4/day13.jsonl",
+      "data/T4/day14.jsonl",
+      "data/T4/day15.jsonl",
+      "data/T4/day16.jsonl",
+      "data/T4/day17.jsonl",
+      "data/T4/day18.jsonl",
+      "data/T4/day19.jsonl",
+      "data/T4/day20.jsonl",
+      "data/T4/day21.jsonl",
+      "data/T4/day22.jsonl",
+      "data/T4/day23.jsonl",
+      "data/T4/day24.jsonl",
+      "data/T4/day25.jsonl",
+      "data/T4/day26.jsonl",
+      "data/T4/day27.jsonl",
+      "data/T4/day28.jsonl",
+      "data/T4/day29.jsonl",
+      "data/T4/day30.jsonl",
+      "data/T4/day31.jsonl",
+      "data/T4/day32.jsonl",
+      "data/T4/day33.jsonl",
+      "data/T4/day34.jsonl",
+      "data/T4/day35.jsonl",
+      "data/T4/day36.jsonl"
+    ],
+    "appearance_cache": "cache/T4.npz"
+  },
+  "T5": {
+    "paper_id": "T5",
+    "sidecars": [
+      "data/T5/day01.jsonl",
+      "data/T5/day02.jsonl",
+      "data/T5/day03.jsonl",
+      "data/T5/day04.jsonl",
+      "data/T5/day05.jsonl",
+      "data/T5/day06.jsonl",
+      "data/T5/day07.jsonl",
+      "data/T5/day08.jsonl",
+      "data/T5/day09.jsonl",
+      "data/T5/day10.jsonl",
+      "data/T5/day11.jsonl",
+      "data/T5/day12.jsonl",
+      "data/T5/day13.jsonl",
+      "data/T5/day14.jsonl",
+      "data/T5/day15.jsonl",
+      "data/T5/day16.jsonl",
+      "data/T5/day17.jsonl",
+      "data/T5/day18.jsonl",
+      "data/T5/day19.jsonl",
+      "data/T5/day20.jsonl",
+      "data/T5/day21.jsonl",
+      "data/T5/day22.jsonl",
+      "data/T5/day23.jsonl",
+      "data/T5/day24.jsonl",
+      "data/T5/day25.jsonl",
+      "data/T5/day26.jsonl",
+      "data/T5/day27.jsonl",
+      "data/T5/day28.jsonl",
+      "data/T5/day29.jsonl",
+      "data/T5/day30.jsonl",
+      "data/T5/day31.jsonl",
+      "data/T5/day32.jsonl",
+      "data/T5/day33.jsonl",
+      "data/T5/day34.jsonl",
+      "data/T5/day35.jsonl",
+      "data/T5/day36.jsonl"
+    ],
+    "appearance_cache": "cache/T5.npz"
+  },
+  "T6": {
+    "paper_id": "T6",
+    "sidecars": [
+      "data/T6/day01.jsonl",
+      "data/T6/day02.jsonl",
+      "data/T6/day03.jsonl",
+      "data/T6/day04.jsonl",
+      "data/T6/day05.jsonl",
+      "data/T6/day06.jsonl",
+      "data/T6/day07.jsonl",
+      "data/T6/day08.jsonl",
+      "data/T6/day09.jsonl",
+      "data/T6/day10.jsonl",
+      "data/T6/day11.jsonl",
+      "data/T6/day12.jsonl",
+      "data/T6/day13.jsonl",
+      "data/T6/day14.jsonl",
+      "data/T6/day15.jsonl",
+      "data/T6/day16.jsonl",
+      "data/T6/day17.jsonl",
+      "data/T6/day18.jsonl",
+      "data/T6/day19.jsonl",
+      "data/T6/day20.jsonl",
+      "data/T6/day21.jsonl",
+      "data/T6/day22.jsonl",
+      "data/T6/day23.jsonl",
+      "data/T6/day24.jsonl",
+      "data/T6/day25.jsonl",
+      "data/T6/day26.jsonl",
+      "data/T6/day27.jsonl",
+      "data/T6/day28.jsonl",
+      "data/T6/day29.jsonl",
+      "data/T6/day30.jsonl",
+      "data/T6/day31.jsonl",
+      "data/T6/day32.jsonl",
+      "data/T6/day33.jsonl",
+      "data/T6/day34.jsonl",
+      "data/T6/day35.jsonl",
+      "data/T6/day36.jsonl"
+    ],
+    "appearance_cache": "cache/T6.npz"
+  },
+  "Sp1": {
+    "paper_id": "Sp1",
+    "sidecars": [
+      "data/Sp1/day01.jsonl",
+      "data/Sp1/day02.jsonl"
+    ],
+    "appearance_cache": "cache/Sp1.npz"
+  },
+  "Sp2": {
+    "paper_id": "Sp2",
+    "sidecars": [
+      "data/Sp2/day01.jsonl",
+      "data/Sp2/day02.jsonl",
+      "data/Sp2/day03.jsonl",
+      "data/Sp2/day04.jsonl",
+      "data/Sp2/day05.jsonl"
+    ],
+    "appearance_cache": "cache/Sp2.npz"
+  },
+  "Sp4": {
+    "paper_id": "Sp3",
+    "sidecars": [
+      "data/Sp4/day01.jsonl",
+      "data/Sp4/day02.jsonl"
+    ],
+    "appearance_cache": "cache/Sp4.npz"
+  },
+  "Sp5": {
+    "paper_id": "Sp4",
+    "sidecars": [
+      "data/Sp5/day01.jsonl",
+      "data/Sp5/day02.jsonl",
+      "data/Sp5/day03.jsonl",
+      "data/Sp5/day04.jsonl",
+      "data/Sp5/day05.jsonl"
+    ],
+    "appearance_cache": "cache/Sp5.npz"
+  },
+  "Sp6": {
+    "paper_id": "Sp5",
+    "sidecars": [
+      "data/Sp6/day01.jsonl",
+      "data/Sp6/day02.jsonl",
+      "data/Sp6/day03.jsonl",
+      "data/Sp6/day04.jsonl",
+      "data/Sp6/day05.jsonl"
+    ],
+    "appearance_cache": "cache/Sp6.npz"
+  },
+  "Sp7": {
+    "paper_id": "Sp6",
+    "sidecars": [
+      "data/Sp7/day01.jsonl",
+      "data/Sp7/day02.jsonl",
+      "data/Sp7/day03.jsonl",
+      "data/Sp7/day04.jsonl",
+      "data/Sp7/day05.jsonl"
+    ],
+    "appearance_cache": "cache/Sp7.npz"
+  },
+  "Sp8": {
+    "paper_id": "Sp7",
+    "sidecars": [
+      "data/Sp8/day01.jsonl",
+      "data/Sp8/day02.jsonl"
+    ],
+    "appearance_cache": "cache/Sp8.npz"
+  },
+  "Sp10": {
+    "paper_id": "Sp8",
+    "sidecars": [
+      "data/Sp10/day01.jsonl",
+      "data/Sp10/day02.jsonl"
+    ],
+    "appearance_cache": "cache/Sp10.npz"
+  },
+  "ST1": {
+    "paper_id": "ST1",
+    "sidecars": [
+      "data/ST1/day01.jsonl",
+      "data/ST1/day02.jsonl",
+      "data/ST1/day03.jsonl",
+      "data/ST1/day04.jsonl",
+      "data/ST1/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST1.npz"
+  },
+  "ST2": {
+    "paper_id": "ST2",
+    "sidecars": [
+      "data/ST2/day01.jsonl",
+      "data/ST2/day02.jsonl",
+      "data/ST2/day03.jsonl",
+      "data/ST2/day04.jsonl",
+      "data/ST2/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST2.npz"
+  },
+  "ST3": {
+    "paper_id": "ST3",
+    "sidecars": [
+      "data/ST3/day01.jsonl",
+      "data/ST3/day02.jsonl",
+      "data/ST3/day03.jsonl",
+      "data/ST3/day04.jsonl",
+      "data/ST3/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST3.npz"
+  },
+  "ST4": {
+    "paper_id": "ST4",
+    "sidecars": [
+      "data/ST4/day01.jsonl",
+      "data/ST4/day02.jsonl",
+      "data/ST4/day03.jsonl",
+      "data/ST4/day04.jsonl",
+      "data/ST4/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST4.npz"
+  },
+  "ST5": {
+    "paper_id": "ST5",
+    "sidecars": [
+      "data/ST5/day01.jsonl",
+      "data/ST5/day02.jsonl",
+      "data/ST5/day03.jsonl",
+      "data/ST5/day04.jsonl",
+      "data/ST5/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST5.npz"
+  },
+  "ST6": {
+    "paper_id": "ST6",
+    "sidecars": [
+      "data/ST6/day01.jsonl",
+      "data/ST6/day02.jsonl",
+      "data/ST6/day03.jsonl",
+      "data/ST6/day04.jsonl",
+      "data/ST6/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST6.npz"
+  },
+  "ST7": {
+    "paper_id": "ST7",
+    "sidecars": [
+      "data/ST7/day01.jsonl",
+      "data/ST7/day02.jsonl",
+      "data/ST7/day03.jsonl",
+      "data/ST7/day04.jsonl",
+      "data/ST7/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST7.npz"
+  },
+  "ST8": {
+    "paper_id": "ST8",
+    "sidecars": [
+      "data/ST8/day01.jsonl",
+      "data/ST8/day02.jsonl",
+      "data/ST8/day03.jsonl",
+      "data/ST8/day04.jsonl",
+      "data/ST8/day05.jsonl",
+      "data/ST8/day06.jsonl",
+      "data/ST8/day07.jsonl",
+      "data/ST8/day08.jsonl",
+      "data/ST8/day09.jsonl",
+      "data/ST8/day10.jsonl",
+      "data/ST8/day11.jsonl",
+      "data/ST8/day12.jsonl",
+      "data/ST8/day13.jsonl",
+      "data/ST8/day14.jsonl",
+      "data/ST8/day15.jsonl",
+      "data/ST8/day16.jsonl",
+      "data/ST8/day17.jsonl",
+      "data/ST8/day18.jsonl",
+      "data/ST8/day19.jsonl",
+      "data/ST8/day20.jsonl",
+      "data/ST8/day21.jsonl",
+      "data/ST8/day22.jsonl",
+      "data/ST8/day23.jsonl",
+      "data/ST8/day24.jsonl"
+    ],
+    "appearance_cache": "cache/ST8.npz"
+  },
+  "ST9": {
+    "paper_id": "ST9",
+    "sidecars": [
+      "data/ST9/day01.jsonl",
+      "data/ST9/day02.jsonl",
+      "data/ST9/day03.jsonl",
+      "data/ST9/day04.jsonl",
+      "data/ST9/day05.jsonl",
+      "data/ST9/day06.jsonl",
+      "data/ST9/day07.jsonl",
+      "data/ST9/day08.jsonl",
+      "data/ST9/day09.jsonl",
+      "data/ST9/day10.jsonl",
+      "data/ST9/day11.jsonl",
+      "data/ST9/day12.jsonl",
+      "data/ST9/day13.jsonl",
+      "data/ST9/day14.jsonl",
+      "data/ST9/day15.jsonl",
+      "data/ST9/day16.jsonl",
+      "data/ST9/day17.jsonl",
+      "data/ST9/day18.jsonl",
+      "data/ST9/day19.jsonl",
+      "data/ST9/day20.jsonl",
+      "data/ST9/day21.jsonl",
+      "data/ST9/day22.jsonl",
+      "data/ST9/day23.jsonl",
+      "data/ST9/day24.jsonl"
+    ],
+    "appearance_cache": "cache/ST9.npz"
+  },
+  "ST10": {
+    "paper_id": "ST10",
+    "sidecars": [
+      "data/ST10/day01.jsonl",
+      "data/ST10/day02.jsonl",
+      "data/ST10/day03.jsonl",
+      "data/ST10/day04.jsonl",
+      "data/ST10/day05.jsonl",
+      "data/ST10/day06.jsonl",
+      "data/ST10/day07.jsonl",
+      "data/ST10/day08.jsonl",
+      "data/ST10/day09.jsonl",
+      "data/ST10/day10.jsonl",
+      "data/ST10/day11.jsonl",
+      "data/ST10/day12.jsonl",
+      "data/ST10/day13.jsonl",
+      "data/ST10/day14.jsonl",
+      "data/ST10/day15.jsonl",
+      "data/ST10/day16.jsonl",
+      "data/ST10/day17.jsonl",
+      "data/ST10/day18.jsonl",
+      "data/ST10/day19.jsonl",
+      "data/ST10/day20.jsonl",
+      "data/ST10/day21.jsonl",
+      "data/ST10/day22.jsonl",
+      "data/ST10/day23.jsonl",
+      "data/ST10/day24.jsonl"
+    ],
+    "appearance_cache": "cache/ST10.npz"
+  },
+  "ST11": {
+    "paper_id": "ST11",
+    "sidecars": [
+      "data/ST11/day01.jsonl",
+      "data/ST11/day02.jsonl",
+      "data/ST11/day03.jsonl",
+      "data/ST11/day04.jsonl",
+      "data/ST11/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST11.npz"
+  },
+  "ST12": {
+    "paper_id": "ST12",
+    "sidecars": [
+      "data/ST12/day01.jsonl",
+      "data/ST12/day02.jsonl",
+      "data/ST12/day03.jsonl",
+      "data/ST12/day04.jsonl",
+      "data/ST12/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST12.npz"
+  },
+  "ST13": {
+    "paper_id": "ST13",
+    "sidecars": [
+      "data/ST13/day01.jsonl",
+      "data/ST13/day02.jsonl",
+      "data/ST13/day03.jsonl",
+      "data/ST13/day04.jsonl",
+      "data/ST13/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST13.npz"
+  },
+  "ST14": {
+    "paper_id": "ST14",
+    "sidecars": [
+      "data/ST14/day01.jsonl",
+      "data/ST14/day02.jsonl",
+      "data/ST14/day03.jsonl",
+      "data/ST14/day04.jsonl",
+      "data/ST14/day05.jsonl",
+      "data/ST14/day06.jsonl",
+      "data/ST14/day07.jsonl",
+      "data/ST14/day08.jsonl",
+      "data/ST14/day09.jsonl",
+      "data/ST14/day10.jsonl",
+      "data/ST14/day11.jsonl",
+      "data/ST14/day12.jsonl",
+      "data/ST14/day13.jsonl",
+      "data/ST14/day14.jsonl",
+      "data/ST14/day15.jsonl",
+      "data/ST14/day16.jsonl",
+      "data/ST14/day17.jsonl",
+      "data/ST14/day18.jsonl",
+      "data/ST14/day19.jsonl",
+      "data/ST14/day20.jsonl",
+      "data/ST14/day21.jsonl",
+      "data/ST14/day22.jsonl",
+      "data/ST14/day23.jsonl",
+      "data/ST14/day24.jsonl",
+      "data/ST14/day25.jsonl",
+      "data/ST14/day26.jsonl",
+      "data/ST14/day27.jsonl",
+      "data/ST14/day28.jsonl"
+    ],
+    "appearance_cache": "cache/ST14.npz"
+  },
+  "ST17": {
+    "paper_id": "ST15",
+    "sidecars": [
+      "data/ST17/day01.jsonl",
+      "data/ST17/day02.jsonl",
+      "data/ST17/day03.jsonl",
+      "data/ST17/day04.jsonl",
+      "data/ST17/day05.jsonl"
+    ],
+    "appearance_cache": "cache/ST17.npz"
+  },
+  "ST18": {
+    "paper_id": "ST16",
+    "sidecars": [
+      "data/ST18/day01.jsonl",
+      "data/ST18/day02.jsonl",
+      "data/ST18/day03.jsonl",
+      "data/ST18/day04.jsonl",
+      "data/ST18/day05.jsonl",
+      "data/ST18/day06.jsonl",
+      "data/ST18/day07.jsonl",
+      "data/ST18/day08.jsonl",
+      "data/ST18/day09.jsonl",
+      "data/ST18/day10.jsonl",
+      "data/ST18/day11.jsonl",
+      "data/ST18/day12.jsonl",
+      "data/ST18/day13.jsonl",
+      "data/ST18/day14.jsonl",
+      "data/ST18/day15.jsonl",
+      "data/ST18/day16.jsonl",
+      "data/ST18/day17.jsonl"
+    ],
+    "appearance_cache": "cache/ST18.npz"
+  },
+  "ST19": {
+    "paper_id": "ST17",
+    "sidecars": [
+      "data/ST19/day01.jsonl",
+      "data/ST19/day02.jsonl",
+      "data/ST19/day03.jsonl",
+      "data/ST19/day04.jsonl",
+      "data/ST19/day05.jsonl",
+      "data/ST19/day06.jsonl",
+      "data/ST19/day07.jsonl",
+      "data/ST19/day08.jsonl",
+      "data/ST19/day09.jsonl",
+      "data/ST19/day10.jsonl",
+      "data/ST19/day11.jsonl",
+      "data/ST19/day12.jsonl",
+      "data/ST19/day13.jsonl",
+      "data/ST19/day14.jsonl",
+      "data/ST19/day15.jsonl",
+      "data/ST19/day16.jsonl",
+      "data/ST19/day17.jsonl"
+    ],
+    "appearance_cache": "cache/ST19.npz"
+  }
+}

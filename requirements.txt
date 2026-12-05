@@ -1,0 +1,6 @@
+# Versions this code was developed and validated against (Python 3.11.11).
+# Nothing here needs a GPU; the framework runs on one CPU thread.
+numpy==2.4.4
+scipy==1.15.1
+scikit-learn==1.6.1
+torch==2.5.1
